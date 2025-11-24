@@ -1,0 +1,5 @@
+{
+  "name": "ProductViz AI",
+  "description": "Visualize your product in various marketing mediums using Gemini 2.5 Flash Image. Upload a product shot and generate photorealistic mockups on t-shirts, mugs, billboards, and more.",
+  "requestFramePermissions": []
+}
